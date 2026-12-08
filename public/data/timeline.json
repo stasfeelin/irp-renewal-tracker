@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T20:49:11.313Z",
+  "generatedAt": "2026-12-08T19:34:52.930Z",
   "sourceUrl": "https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-renew-your-current-permission/renewing-your-registration-permission-if-you-live-in-the-republic-of-ireland/",
-  "latestObservedAt": "2026-11-30T17:00:37Z",
-  "observationCount": 386,
+  "latestObservedAt": "2026-12-08T19:34:20Z",
+  "observationCount": 388,
   "categorySplitAt": "2026-04-08T18:15:54Z",
   "groups": [
     {
@@ -11,16 +11,16 @@
         "1",
         "1H"
       ],
-      "date": "2026-10-04",
-      "observedAt": "2026-11-30T17:00:37Z"
+      "date": "2026-10-10",
+      "observedAt": "2026-12-08T19:34:20Z"
     },
     {
       "label": "1G",
       "stamps": [
         "1G"
       ],
-      "date": "2026-10-02",
-      "observedAt": "2026-11-30T17:00:37Z"
+      "date": "2026-10-10",
+      "observedAt": "2026-12-08T19:34:20Z"
     },
     {
       "label": "2, 2A, 1A",
@@ -29,24 +29,24 @@
         "2A",
         "1A"
       ],
-      "date": "2026-09-30",
-      "observedAt": "2026-11-30T17:00:37Z"
+      "date": "2026-10-05",
+      "observedAt": "2026-12-08T19:34:20Z"
     },
     {
       "label": "4",
       "stamps": [
         "4"
       ],
-      "date": "2026-10-13",
-      "observedAt": "2026-11-30T17:00:37Z"
+      "date": "2026-10-20",
+      "observedAt": "2026-12-08T19:34:20Z"
     },
     {
       "label": "All other categories",
       "stamps": [
         "OTHER"
       ],
-      "date": "2026-10-20",
-      "observedAt": "2026-11-30T17:00:37Z"
+      "date": "2026-11-11",
+      "observedAt": "2026-12-08T19:34:20Z"
     }
   ],
   "stamps": [
@@ -54,8 +54,8 @@
       "stamp": "1",
       "label": "1, 1H",
       "current": {
-        "observedAt": "2026-11-30T17:00:37Z",
-        "date": "2026-10-04"
+        "observedAt": "2026-12-08T19:34:20Z",
+        "date": "2026-10-10"
       },
       "first": {
         "observedAt": "2024-11-07T12:24:02Z",
@@ -201,25 +201,33 @@
         {
           "observedAt": "2026-11-30T17:00:37Z",
           "date": "2026-10-04"
+        },
+        {
+          "observedAt": "2026-12-08T17:00:52Z",
+          "date": "2026-10-10"
+        },
+        {
+          "observedAt": "2026-12-08T19:34:20Z",
+          "date": "2026-10-10"
         }
       ],
-      "lastAdvanceAt": "2026-11-30T17:00:37Z",
-      "daysSinceAdvance": 7.1587304745370375,
+      "lastAdvanceAt": "2026-12-08T17:00:52Z",
+      "daysSinceAdvance": 0.10695520833333333,
       "pace": {
         "d30": {
-          "rate": 0.9999950397071443,
-          "spanDays": 21.000104166666667,
-          "observations": 4
+          "rate": 0.9276166360218099,
+          "spanDays": 29.10685185185185,
+          "observations": 6
         },
         "d90": {
-          "rate": 0.8039491480552319,
-          "spanDays": 77.11930555555556,
-          "observations": 12
+          "rate": 0.7978780832184994,
+          "spanDays": 85.22605324074074,
+          "observations": 14
         },
         "all": {
-          "rate": 0.9546037816364747,
-          "spanDays": 753.1920717592593,
-          "observations": 35
+          "rate": 0.9523198795041697,
+          "spanDays": 761.2988194444445,
+          "observations": 37
         }
       }
     },
@@ -227,8 +235,8 @@
       "stamp": "1A",
       "label": "2, 2A, 1A",
       "current": {
-        "observedAt": "2026-11-30T17:00:37Z",
-        "date": "2026-09-30"
+        "observedAt": "2026-12-08T19:34:20Z",
+        "date": "2026-10-05"
       },
       "first": {
         "observedAt": "2024-11-07T12:24:02Z",
@@ -386,25 +394,33 @@
         {
           "observedAt": "2026-11-30T17:00:37Z",
           "date": "2026-09-30"
+        },
+        {
+          "observedAt": "2026-12-08T17:00:52Z",
+          "date": "2026-10-05"
+        },
+        {
+          "observedAt": "2026-12-08T19:34:20Z",
+          "date": "2026-10-05"
         }
       ],
-      "lastAdvanceAt": "2026-11-30T17:00:37Z",
-      "daysSinceAdvance": 7.1587304745370375,
+      "lastAdvanceAt": "2026-12-08T17:00:52Z",
+      "daysSinceAdvance": 0.10695520833333333,
       "pace": {
         "d30": {
-          "rate": 0.9047574168778925,
-          "spanDays": 21.000104166666667,
-          "observations": 4
+          "rate": 0.8245481209082755,
+          "spanDays": 29.10685185185185,
+          "observations": 6
         },
         "d90": {
-          "rate": 1.089221426397411,
-          "spanDays": 77.11930555555556,
-          "observations": 12
+          "rate": 1.04428160891833,
+          "spanDays": 85.22605324074074,
+          "observations": 14
         },
         "all": {
-          "rate": 0.9492930512796655,
-          "spanDays": 753.1920717592593,
-          "observations": 38
+          "rate": 0.9457521561972444,
+          "spanDays": 761.2988194444445,
+          "observations": 40
         }
       }
     },
@@ -412,8 +428,8 @@
       "stamp": "1G",
       "label": "1G",
       "current": {
-        "observedAt": "2026-11-30T17:00:37Z",
-        "date": "2026-10-02"
+        "observedAt": "2026-12-08T19:34:20Z",
+        "date": "2026-10-10"
       },
       "first": {
         "observedAt": "2024-11-07T12:24:02Z",
@@ -567,25 +583,33 @@
         {
           "observedAt": "2026-11-30T17:00:37Z",
           "date": "2026-10-02"
+        },
+        {
+          "observedAt": "2026-12-08T17:00:52Z",
+          "date": "2026-10-10"
+        },
+        {
+          "observedAt": "2026-12-08T19:34:20Z",
+          "date": "2026-10-10"
         }
       ],
-      "lastAdvanceAt": "2026-11-30T17:00:37Z",
-      "daysSinceAdvance": 7.1587304745370375,
+      "lastAdvanceAt": "2026-12-08T17:00:52Z",
+      "daysSinceAdvance": 0.10695520833333333,
       "pace": {
         "d30": {
-          "rate": 0.6666633598047629,
-          "spanDays": 21.000104166666667,
-          "observations": 4
+          "rate": 0.7558357774992525,
+          "spanDays": 29.10685185185185,
+          "observations": 6
         },
         "d90": {
-          "rate": 1.050320661168932,
-          "spanDays": 77.11930555555556,
-          "observations": 12
+          "rate": 1.04428160891833,
+          "spanDays": 85.22605324074074,
+          "observations": 14
         },
         "all": {
-          "rate": 0.9519484164580702,
-          "spanDays": 753.1920717592593,
-          "observations": 37
+          "rate": 0.9523198795041697,
+          "spanDays": 761.2988194444445,
+          "observations": 39
         }
       }
     },
@@ -593,8 +617,8 @@
       "stamp": "1H",
       "label": "1, 1H",
       "current": {
-        "observedAt": "2026-11-30T17:00:37Z",
-        "date": "2026-10-04"
+        "observedAt": "2026-12-08T19:34:20Z",
+        "date": "2026-10-10"
       },
       "first": {
         "observedAt": "2024-11-07T12:24:02Z",
@@ -740,25 +764,33 @@
         {
           "observedAt": "2026-11-30T17:00:37Z",
           "date": "2026-10-04"
+        },
+        {
+          "observedAt": "2026-12-08T17:00:52Z",
+          "date": "2026-10-10"
+        },
+        {
+          "observedAt": "2026-12-08T19:34:20Z",
+          "date": "2026-10-10"
         }
       ],
-      "lastAdvanceAt": "2026-11-30T17:00:37Z",
-      "daysSinceAdvance": 7.1587304745370375,
+      "lastAdvanceAt": "2026-12-08T17:00:52Z",
+      "daysSinceAdvance": 0.10695520833333333,
       "pace": {
         "d30": {
-          "rate": 0.9999950397071443,
-          "spanDays": 21.000104166666667,
-          "observations": 4
+          "rate": 0.9276166360218099,
+          "spanDays": 29.10685185185185,
+          "observations": 6
         },
         "d90": {
-          "rate": 0.8039491480552319,
-          "spanDays": 77.11930555555556,
-          "observations": 12
+          "rate": 0.7978780832184994,
+          "spanDays": 85.22605324074074,
+          "observations": 14
         },
         "all": {
-          "rate": 0.9546037816364747,
-          "spanDays": 753.1920717592593,
-          "observations": 35
+          "rate": 0.9523198795041697,
+          "spanDays": 761.2988194444445,
+          "observations": 37
         }
       }
     },
@@ -766,8 +798,8 @@
       "stamp": "2",
       "label": "2, 2A, 1A",
       "current": {
-        "observedAt": "2026-11-30T17:00:37Z",
-        "date": "2026-09-30"
+        "observedAt": "2026-12-08T19:34:20Z",
+        "date": "2026-10-05"
       },
       "first": {
         "observedAt": "2024-11-07T12:24:02Z",
@@ -925,25 +957,33 @@
         {
           "observedAt": "2026-11-30T17:00:37Z",
           "date": "2026-09-30"
+        },
+        {
+          "observedAt": "2026-12-08T17:00:52Z",
+          "date": "2026-10-05"
+        },
+        {
+          "observedAt": "2026-12-08T19:34:20Z",
+          "date": "2026-10-05"
         }
       ],
-      "lastAdvanceAt": "2026-11-30T17:00:37Z",
-      "daysSinceAdvance": 7.1587304745370375,
+      "lastAdvanceAt": "2026-12-08T17:00:52Z",
+      "daysSinceAdvance": 0.10695520833333333,
       "pace": {
         "d30": {
-          "rate": 0.9047574168778925,
-          "spanDays": 21.000104166666667,
-          "observations": 4
+          "rate": 0.8245481209082755,
+          "spanDays": 29.10685185185185,
+          "observations": 6
         },
         "d90": {
-          "rate": 1.089221426397411,
-          "spanDays": 77.11930555555556,
-          "observations": 12
+          "rate": 1.04428160891833,
+          "spanDays": 85.22605324074074,
+          "observations": 14
         },
         "all": {
-          "rate": 0.9492930512796655,
-          "spanDays": 753.1920717592593,
-          "observations": 38
+          "rate": 0.9457521561972444,
+          "spanDays": 761.2988194444445,
+          "observations": 40
         }
       }
     },
@@ -951,8 +991,8 @@
       "stamp": "2A",
       "label": "2, 2A, 1A",
       "current": {
-        "observedAt": "2026-11-30T17:00:37Z",
-        "date": "2026-09-30"
+        "observedAt": "2026-12-08T19:34:20Z",
+        "date": "2026-10-05"
       },
       "first": {
         "observedAt": "2024-11-07T12:24:02Z",
@@ -1110,25 +1150,33 @@
         {
           "observedAt": "2026-11-30T17:00:37Z",
           "date": "2026-09-30"
+        },
+        {
+          "observedAt": "2026-12-08T17:00:52Z",
+          "date": "2026-10-05"
+        },
+        {
+          "observedAt": "2026-12-08T19:34:20Z",
+          "date": "2026-10-05"
         }
       ],
-      "lastAdvanceAt": "2026-11-30T17:00:37Z",
-      "daysSinceAdvance": 7.1587304745370375,
+      "lastAdvanceAt": "2026-12-08T17:00:52Z",
+      "daysSinceAdvance": 0.10695520833333333,
       "pace": {
         "d30": {
-          "rate": 0.9047574168778925,
-          "spanDays": 21.000104166666667,
-          "observations": 4
+          "rate": 0.8245481209082755,
+          "spanDays": 29.10685185185185,
+          "observations": 6
         },
         "d90": {
-          "rate": 1.089221426397411,
-          "spanDays": 77.11930555555556,
-          "observations": 12
+          "rate": 1.04428160891833,
+          "spanDays": 85.22605324074074,
+          "observations": 14
         },
         "all": {
-          "rate": 0.9492930512796655,
-          "spanDays": 753.1920717592593,
-          "observations": 38
+          "rate": 0.9457521561972444,
+          "spanDays": 761.2988194444445,
+          "observations": 40
         }
       }
     },
@@ -1136,8 +1184,8 @@
       "stamp": "4",
       "label": "4",
       "current": {
-        "observedAt": "2026-11-30T17:00:37Z",
-        "date": "2026-10-13"
+        "observedAt": "2026-12-08T19:34:20Z",
+        "date": "2026-10-20"
       },
       "first": {
         "observedAt": "2024-11-07T12:24:02Z",
@@ -1291,25 +1339,33 @@
         {
           "observedAt": "2026-11-30T17:00:37Z",
           "date": "2026-10-13"
+        },
+        {
+          "observedAt": "2026-12-08T17:00:52Z",
+          "date": "2026-10-20"
+        },
+        {
+          "observedAt": "2026-12-08T19:34:20Z",
+          "date": "2026-10-20"
         }
       ],
-      "lastAdvanceAt": "2026-11-30T17:00:37Z",
-      "daysSinceAdvance": 7.1587304745370375,
+      "lastAdvanceAt": "2026-12-08T17:00:52Z",
+      "daysSinceAdvance": 0.10695520833333333,
       "pace": {
         "d30": {
-          "rate": 0.9523762282925184,
-          "spanDays": 21.000104166666667,
-          "observations": 4
+          "rate": 0.9276166360218099,
+          "spanDays": 29.10685185185185,
+          "observations": 6
         },
         "d90": {
-          "rate": 0.8947176002550161,
-          "spanDays": 77.11930555555556,
-          "observations": 12
+          "rate": 0.8917460930089111,
+          "spanDays": 85.22605324074074,
+          "observations": 14
         },
         "all": {
-          "rate": 0.9665529249392957,
-          "spanDays": 753.1920717592593,
-          "observations": 37
+          "rate": 0.9654553261180203,
+          "spanDays": 761.2988194444445,
+          "observations": 39
         }
       }
     },
@@ -1317,8 +1373,8 @@
       "stamp": "OTHER",
       "label": "All other categories",
       "current": {
-        "observedAt": "2026-11-30T17:00:37Z",
-        "date": "2026-10-20"
+        "observedAt": "2026-12-08T19:34:20Z",
+        "date": "2026-11-11"
       },
       "first": {
         "observedAt": "2024-11-07T12:24:02Z",
@@ -1464,25 +1520,33 @@
         {
           "observedAt": "2026-11-30T17:00:37Z",
           "date": "2026-10-20"
+        },
+        {
+          "observedAt": "2026-12-08T17:00:52Z",
+          "date": "2026-11-11"
+        },
+        {
+          "observedAt": "2026-12-08T19:34:20Z",
+          "date": "2026-11-11"
         }
       ],
-      "lastAdvanceAt": "2026-11-30T17:00:37Z",
-      "daysSinceAdvance": 7.1587304745370375,
+      "lastAdvanceAt": "2026-12-08T17:00:52Z",
+      "daysSinceAdvance": 0.10695520833333333,
       "pace": {
         "d30": {
-          "rate": 0.7142821712193888,
-          "spanDays": 21.000104166666667,
-          "observations": 4
+          "rate": 1.2711783530669247,
+          "spanDays": 29.10685185185185,
+          "observations": 6
         },
         "d90": {
-          "rate": 0.9076845219978424,
-          "spanDays": 77.11930555555556,
-          "observations": 9
+          "rate": 1.0794821125897345,
+          "spanDays": 85.22605324074074,
+          "observations": 11
         },
         "all": {
-          "rate": 0.975846703063712,
-          "spanDays": 753.1920717592593,
-          "observations": 35
+          "rate": 0.9943533086684917,
+          "spanDays": 761.2988194444445,
+          "observations": 37
         }
       }
     }

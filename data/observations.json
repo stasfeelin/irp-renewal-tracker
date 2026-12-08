@@ -1,6 +1,6 @@
 {
   "sourceUrl": "https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-renew-your-current-permission/renewing-your-registration-permission-if-you-live-in-the-republic-of-ireland/",
-  "generatedAt": "2026-12-07T20:49:11.232Z",
+  "generatedAt": "2026-12-08T19:34:52.829Z",
   "checked": [
     "20241102200218",
     "20241107122402",
@@ -344,7 +344,9 @@
     "20261129090029",
     "20261129161833",
     "20261130090038",
-    "20261130170037"
+    "20261130170037",
+    "20261208170052",
+    "20261208193420"
   ],
   "snapshots": [
     {
@@ -17040,6 +17042,94 @@
             "OTHER"
           ],
           "date": "2026-10-20"
+        }
+      ]
+    },
+    {
+      "timestamp": "20261208170052",
+      "observedAt": "2026-12-08T17:00:52Z",
+      "rows": [
+        {
+          "label": "1, 1H",
+          "members": [
+            "1",
+            "1H"
+          ],
+          "date": "2026-10-10"
+        },
+        {
+          "label": "1G",
+          "members": [
+            "1G"
+          ],
+          "date": "2026-10-10"
+        },
+        {
+          "label": "2, 2A, 1A",
+          "members": [
+            "2",
+            "2A",
+            "1A"
+          ],
+          "date": "2026-10-05"
+        },
+        {
+          "label": "4",
+          "members": [
+            "4"
+          ],
+          "date": "2026-10-20"
+        },
+        {
+          "label": "All other categories",
+          "members": [
+            "OTHER"
+          ],
+          "date": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "timestamp": "20261208193420",
+      "observedAt": "2026-12-08T19:34:20Z",
+      "rows": [
+        {
+          "label": "1, 1H",
+          "members": [
+            "1",
+            "1H"
+          ],
+          "date": "2026-10-10"
+        },
+        {
+          "label": "1G",
+          "members": [
+            "1G"
+          ],
+          "date": "2026-10-10"
+        },
+        {
+          "label": "2, 2A, 1A",
+          "members": [
+            "2",
+            "2A",
+            "1A"
+          ],
+          "date": "2026-10-05"
+        },
+        {
+          "label": "4",
+          "members": [
+            "4"
+          ],
+          "date": "2026-10-20"
+        },
+        {
+          "label": "All other categories",
+          "members": [
+            "OTHER"
+          ],
+          "date": "2026-11-11"
         }
       ]
     }
