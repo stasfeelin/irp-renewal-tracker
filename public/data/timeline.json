@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:34:52.930Z",
+  "generatedAt": "2026-12-09T22:31:51.763Z",
   "sourceUrl": "https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-renew-your-current-permission/renewing-your-registration-permission-if-you-live-in-the-republic-of-ireland/",
   "latestObservedAt": "2026-12-08T19:34:20Z",
   "observationCount": 388,
@@ -212,12 +212,12 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 0.10695520833333333,
+      "daysSinceAdvance": 1.2298583680555555,
       "pace": {
         "d30": {
-          "rate": 0.9276166360218099,
-          "spanDays": 29.10685185185185,
-          "observations": 6
+          "rate": 0.8142578902175962,
+          "spanDays": 22.106018518518518,
+          "observations": 5
         },
         "d90": {
           "rate": 0.7978780832184994,
@@ -405,12 +405,12 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 0.10695520833333333,
+      "daysSinceAdvance": 1.2298583680555555,
       "pace": {
         "d30": {
-          "rate": 0.8245481209082755,
-          "spanDays": 29.10685185185185,
-          "observations": 6
+          "rate": 0.72378479130453,
+          "spanDays": 22.106018518518518,
+          "observations": 5
         },
         "d90": {
           "rate": 1.04428160891833,
@@ -594,12 +594,12 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 0.10695520833333333,
+      "daysSinceAdvance": 1.2298583680555555,
       "pace": {
         "d30": {
-          "rate": 0.7558357774992525,
-          "spanDays": 29.10685185185185,
-          "observations": 6
+          "rate": 0.6785482418479969,
+          "spanDays": 22.106018518518518,
+          "observations": 5
         },
         "d90": {
           "rate": 1.04428160891833,
@@ -775,12 +775,12 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 0.10695520833333333,
+      "daysSinceAdvance": 1.2298583680555555,
       "pace": {
         "d30": {
-          "rate": 0.9276166360218099,
-          "spanDays": 29.10685185185185,
-          "observations": 6
+          "rate": 0.8142578902175962,
+          "spanDays": 22.106018518518518,
+          "observations": 5
         },
         "d90": {
           "rate": 0.7978780832184994,
@@ -968,12 +968,12 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 0.10695520833333333,
+      "daysSinceAdvance": 1.2298583680555555,
       "pace": {
         "d30": {
-          "rate": 0.8245481209082755,
-          "spanDays": 29.10685185185185,
-          "observations": 6
+          "rate": 0.72378479130453,
+          "spanDays": 22.106018518518518,
+          "observations": 5
         },
         "d90": {
           "rate": 1.04428160891833,
@@ -1161,12 +1161,12 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 0.10695520833333333,
+      "daysSinceAdvance": 1.2298583680555555,
       "pace": {
         "d30": {
-          "rate": 0.8245481209082755,
-          "spanDays": 29.10685185185185,
-          "observations": 6
+          "rate": 0.72378479130453,
+          "spanDays": 22.106018518518518,
+          "observations": 5
         },
         "d90": {
           "rate": 1.04428160891833,
@@ -1350,12 +1350,12 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 0.10695520833333333,
+      "daysSinceAdvance": 1.2298583680555555,
       "pace": {
         "d30": {
-          "rate": 0.9276166360218099,
-          "spanDays": 29.10685185185185,
-          "observations": 6
+          "rate": 0.9047309891306624,
+          "spanDays": 22.106018518518518,
+          "observations": 5
         },
         "d90": {
           "rate": 0.8917460930089111,
@@ -1531,12 +1531,12 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 0.10695520833333333,
+      "daysSinceAdvance": 1.2298583680555555,
       "pace": {
         "d30": {
-          "rate": 1.2711783530669247,
-          "spanDays": 29.10685185185185,
-          "observations": 6
+          "rate": 1.492806132065593,
+          "spanDays": 22.106018518518518,
+          "observations": 5
         },
         "d90": {
           "rate": 1.0794821125897345,
