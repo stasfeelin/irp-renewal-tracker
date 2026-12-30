@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:27:26.416Z",
+  "generatedAt": "2026-12-30T22:22:35.731Z",
   "sourceUrl": "https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-renew-your-current-permission/renewing-your-registration-permission-if-you-live-in-the-republic-of-ireland/",
   "latestObservedAt": "2026-12-08T19:34:20Z",
   "observationCount": 388,
@@ -212,13 +212,9 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 21.935120555555557,
+      "daysSinceAdvance": 22.2234228125,
       "pace": {
-        "d30": {
-          "rate": 0.7401241821013873,
-          "spanDays": 8.106747685185185,
-          "observations": 3
-        },
+        "d30": null,
         "d90": {
           "rate": 0.9181418937721213,
           "spanDays": 64.2602199074074,
@@ -405,13 +401,9 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 21.935120555555557,
+      "daysSinceAdvance": 22.2234228125,
       "pace": {
-        "d30": {
-          "rate": 0.6167701517511561,
-          "spanDays": 8.106747685185185,
-          "observations": 3
-        },
+        "d30": null,
         "d90": {
           "rate": 0.8403332587066873,
           "spanDays": 64.2602199074074,
@@ -594,13 +586,9 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 21.935120555555557,
+      "daysSinceAdvance": 22.2234228125,
       "pace": {
-        "d30": {
-          "rate": 0.9868322428018497,
-          "spanDays": 8.106747685185185,
-          "observations": 3
-        },
+        "d30": null,
         "d90": {
           "rate": 0.9492653477982949,
           "spanDays": 64.2602199074074,
@@ -775,13 +763,9 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 21.935120555555557,
+      "daysSinceAdvance": 22.2234228125,
       "pace": {
-        "d30": {
-          "rate": 0.7401241821013873,
-          "spanDays": 8.106747685185185,
-          "observations": 3
-        },
+        "d30": null,
         "d90": {
           "rate": 0.9181418937721213,
           "spanDays": 64.2602199074074,
@@ -968,13 +952,9 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 21.935120555555557,
+      "daysSinceAdvance": 22.2234228125,
       "pace": {
-        "d30": {
-          "rate": 0.6167701517511561,
-          "spanDays": 8.106747685185185,
-          "observations": 3
-        },
+        "d30": null,
         "d90": {
           "rate": 0.8403332587066873,
           "spanDays": 64.2602199074074,
@@ -1161,13 +1141,9 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 21.935120555555557,
+      "daysSinceAdvance": 22.2234228125,
       "pace": {
-        "d30": {
-          "rate": 0.6167701517511561,
-          "spanDays": 8.106747685185185,
-          "observations": 3
-        },
+        "d30": null,
         "d90": {
           "rate": 0.8403332587066873,
           "spanDays": 64.2602199074074,
@@ -1350,13 +1326,9 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 21.935120555555557,
+      "daysSinceAdvance": 22.2234228125,
       "pace": {
-        "d30": {
-          "rate": 0.8634782124516185,
-          "spanDays": 8.106747685185185,
-          "observations": 3
-        },
+        "d30": null,
         "d90": {
           "rate": 0.8247715316936004,
           "spanDays": 64.2602199074074,
@@ -1531,13 +1503,9 @@
         }
       ],
       "lastAdvanceAt": "2026-12-08T17:00:52Z",
-      "daysSinceAdvance": 21.935120555555557,
+      "daysSinceAdvance": 22.2234228125,
       "pace": {
-        "d30": {
-          "rate": 2.713788667705087,
-          "spanDays": 8.106747685185185,
-          "observations": 3
-        },
+        "d30": null,
         "d90": {
           "rate": 0.9959505288375553,
           "spanDays": 64.2602199074074,
